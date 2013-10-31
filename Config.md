@@ -1,4 +1,10 @@
-# Configurationvalues for the `hgcfg` extension
+# Configuration values for the `hgcfg` extension
+
+## Contents
+
+* [Options](#markdown-header-options)
+    * [`delete_on_replace`](#markdown-header-delete_on_replace)
+* [Colors](#markdown-header-colors)
 
 ## Options
 
