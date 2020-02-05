@@ -92,14 +92,14 @@ A `!` indicates the file is not present, `ro` indicates the file is not writeabl
 
 ## Installation
 
-To install this extension, download the files in the [hgext](https://bitbucket.org/bmearns/hgcfg/src/tip/hgext) directory to your system
+To install this extension, download the files in the [hgext](https://github.com/tue-robotics/hgcfg/tree/master/hgext) directory to your system
 and edit your hgrc config file to add the `hgcfg.py` file as an extension:
 
     :::cfg
     [extensions]
     hgcfg = /path/to/hgcfg/hgext/hgcfg.py
 
-You can just as well clone the entire [hgext repository][https://bitbucket.org/bmearns/hgcfg] and use it the same way, just make sure to point
+You can just as well clone the entire [hgcfg repository][https://github.com/tue-robotics/hgcfg] and use it the same way, just make sure to point
 the extension at `hgcfg.py`.
 
 It doesn't matter where you place the files, but a common place to put them is under `~/.hgext` (on Windows, this would be
@@ -109,7 +109,7 @@ It doesn't matter where you place the files, but a common place to put them is u
 
 The following shows the results of issuing the `hg listcfgs` command in conjunction with the built-in `color` extension.
 
-![hg listcfgs](https://bytebucket.org/bmearns/hgcfg/wiki/res/ss_listcfgs.png "Output of 'hg listcfgs' command")
+![hg listcfgs](https://raw.githubusercontent.com/wiki/tue-robotics/hgcfg/res/ss_listcfgs.png "Output of 'hg listcfgs' command")
 
 For more screen shots, see [ScreenShots](ScreenShots).
 
@@ -119,5 +119,3 @@ For information on customizing the colors used by the extension, see [Config#Col
 
 * [Config](Config) - Configuration keys
 * [ScreenShots](ScreenShots) - More screen shots
-
-
